@@ -1,8 +1,8 @@
-### Hi, I'm João Neto — but you can call me Neto 👋
+### Hi, I'm João Neto but you can call me Neto 👋
 
 I'm a **Full Stack Developer** who builds products end to end, from database modeling to production deployment. My strongest experience is in back-end development with **Node.js** and **TypeScript**, and I also build interfaces with **React** and **Next.js**.
 
-Most recently, I was the **lead developer at Portüs Digital**, where I owned a recruitment platform end to end — REST APIs with Node.js and Fastify, web apps with React and Next.js, and containerized services on GCP with Docker. There I built the platform's **smart matching system**, scoring candidate-to-job compatibility across **30,000+ profiles in under 100ms**.
+Most recently, I was the **lead developer at Portüs Digital**, where I owned a recruitment platform end to end REST APIs with Node.js and Fastify, web apps with React and Next.js, and containerized services on GCP with Docker. There I built the platform's **smart matching system**, scoring candidate-to-job compatibility across **30,000+ profiles in under 100ms**.
 
 Before that, at **Guiná**, I cut an agronomic scoring engine's response time **from 30 seconds to 3 seconds** with an async integration layer over Pub/Sub across 5+ external services.
 
@@ -10,9 +10,11 @@ Before that, at **Guiná**, I cut an agronomic scoring engine's response time **
 
 ### 🚀 Other Projects
 
-- **[confere](https://github.com/Dev-Etto/confere)** — deterministic, explainable financial reconciliation engine for Node.js and TypeScript (CSV, OFX, CNAB, Pix and boleto), published on [npm](https://www.npmjs.com/package/confere).
-- **[surge-kit](https://github.com/Dev-Etto/surge-kit)** — open-source, zero-dependency Circuit Breaker for Node.js, published on [npm](https://www.npmjs.com/package/surge-kit), with TypeScript Decorators support.
-- **[flowPay](https://github.com/Dev-Etto/flowPay)** — asynchronous payment engine with Java, Spring Boot and RabbitMQ.
+ **[confere](https://github.com/Dev-Etto/confere)** deterministic, explainable financial reconciliation engine for Node.js and TypeScript (CSV, OFX, CNAB, Pix and boleto), published on [npm](https://www.npmjs.com/package/confere).
+ 
+ **[surge-kit](https://github.com/Dev-Etto/surge-kit)** open-source, zero-dependency Circuit Breaker for Node.js, published on [npm](https://www.npmjs.com/package/surge-kit), with TypeScript Decorators support.
+ 
+ **[flowPay](https://github.com/Dev-Etto/flowPay)** asynchronous payment engine with Java, Spring Boot and RabbitMQ.
 
 <br/>
 
