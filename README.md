@@ -8,24 +8,9 @@ Before that, at **Guiná**, I cut an agronomic scoring engine's response time **
 
 <br/>
 
-### ⭐ Featured: confere
-
-**[confere](https://github.com/Dev-Etto/confere)** is my newest open-source project, now **v1.0 on [npm](https://www.npmjs.com/package/confere)**: a deterministic, explainable financial reconciliation engine for Node.js and TypeScript.
-
-It matches what your system recorded against what actually happened to the money (bank statements, PSP reports, return files) and explains every difference, even the transaction that *almost* matched.
-
-- Reads **CSV, OFX and CNAB 240/400**, with **Pix and boleto** presets and Brazilian bank-holiday calendars
-- Money as integer minor units, never floats, and auditable, deterministic reports
-- **100k transactions per side in ~0.3 s**, zero runtime dependencies, plus a CLI that fails CI on mismatches
-
-```bash
-npm install confere
-```
-
-<br/>
-
 ### 🚀 Other Projects
 
+- **[confere](https://github.com/Dev-Etto/confere)** — deterministic, explainable financial reconciliation engine for Node.js and TypeScript (CSV, OFX, CNAB, Pix and boleto), published on [npm](https://www.npmjs.com/package/confere).
 - **[surge-kit](https://github.com/Dev-Etto/surge-kit)** — open-source, zero-dependency Circuit Breaker for Node.js, published on [npm](https://www.npmjs.com/package/surge-kit), with TypeScript Decorators support.
 - **[flowPay](https://github.com/Dev-Etto/flowPay)** — asynchronous payment engine with Java, Spring Boot and RabbitMQ.
 
